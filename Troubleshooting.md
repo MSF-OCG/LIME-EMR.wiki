@@ -1,3 +1,11 @@
+
+### Docker project shorthand -p error 
+
+<img width="532" alt="Screenshot 2025-04-24 at 2 44 15 PM" src="https://github.com/user-attachments/assets/c8aff01c-4955-4c5d-9b77-285b4bd865c7" />
+
+> **Solution**   
+Upgrade Docker and Docker Compose on the VM 
+
 ### Docker MySQL Container not running because of port conflict 3306 already used
 <img width="1672" alt="Screenshot 2025-04-24 at 2 43 43 PM" src="https://github.com/user-attachments/assets/93a71591-a647-46f3-aeed-c6dd64f016ee" />
 
