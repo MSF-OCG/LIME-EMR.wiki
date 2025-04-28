@@ -12,3 +12,10 @@ Upgrade Docker and Docker Compose on the VM
 > **Solution**   
 ` sudo systemctl stop mysql `  
 `sudo lsof -i :3306 `
+
+### Failing to download latest LIME version using `get_lime.sh` script from tooling  
+<img width="1173" alt="Screenshot 2025-04-28 at 4 30 57 PM" src="https://github.com/user-attachments/assets/666ecf5a-43fd-4d64-9d3a-af20ce3660dd" />
+
+> **Solution**
+Set your Github fine grained token for public repositories in local env  
+`export GITHUB_AUTH_TOKEN=your_github_token_here`
