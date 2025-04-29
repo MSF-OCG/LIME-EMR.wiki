@@ -5,6 +5,22 @@
 
 > **Solution**   
 Upgrade Docker and Docker Compose on the VM 
+`
+sudo apt update
+sudo apt install -y ca-certificates curl gnupg lsb-release
+
+sudo install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | \
+  sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] \
+  https://download.docker.com/linux/ubuntu \
+  $(lsb_release -cs) stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt update
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+`
 
 ### Docker MySQL Container not running because of port conflict 3306 already used
 <img width="1672" alt="Screenshot 2025-04-24 at 2 43 43 PM" src="https://github.com/user-attachments/assets/93a71591-a647-46f3-aeed-c6dd64f016ee" />
