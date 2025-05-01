@@ -32,6 +32,20 @@ chmod +x /home/lime/full_backup.sh /home/lime/incremental_backup.sh
 6. Verify scripts execution (nightly and hourly) + restoration
 7. Verify monitoring metrics reporting correctly
 
+# Manual execution examples
+* Run full backup  
+```
+bash full_backup.sh
+```
+* Run incremental backup  
+```
+bash incremental_backup.sh
+```
+* Run restore backup
+```
+bash restore_backup.sh --full /home/backup/full/2025-05-01_16-45-10/ --incremental /home/backup/incremental/2025-05-01_16-45-24/
+```
+
 # Demonstration on MSF FiWi 
 * Setup
 
