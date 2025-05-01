@@ -26,3 +26,8 @@ chmod +x /home/lime/full_backup.sh /home/lime/incremental_backup.sh
 6. Verify monitoring metrics reporting correctly
 
 # Demonstration on MSF FiWi 
+* Setup
+
+* Execution
+
+* Restoration
