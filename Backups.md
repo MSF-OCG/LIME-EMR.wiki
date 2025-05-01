@@ -46,7 +46,6 @@ bash incremental_backup.sh
 bash restore_backup.sh --full /home/backup/full/2025-05-01_16-45-10/ --incremental /home/backup/incremental/2025-05-01_16-45-24/
 export TRAEFIK="false" && ./stop-demo.sh
 export TRAEFIK="false" && ./start-demo.sh
-
 ```
 
 # Demonstration on MSF FiWi 
