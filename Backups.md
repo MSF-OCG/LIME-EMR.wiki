@@ -1,0 +1,28 @@
+# Requirements
+* Nightly full backups at 2 am GMT
+* Hourly incremental backups
+* Backup folder: /home/backup/
+* Scheduler: Crontab
+* Retention: 30 last full backups, 72 last hourly backups
+* Redundancy: remote NAS managed by infra team
+* Restoration granularity: hourly
+* Solution: MariaDB Backup
+
+# Setup
+1. Add [.env](https://github.com/MSF-OCG/LIME-EMR-Tooling/blob/dev/Procedures/Backups/.env.example) with variables + backup scripts ([full](https://github.com/MSF-OCG/LIME-EMR-Tooling/blob/dev/Procedures/Backups/full_backup.sh), [incremental](https://github.com/MSF-OCG/LIME-EMR-Tooling/blob/dev/Procedures/Backups/incremental_backup.sh), [restore](https://github.com/MSF-OCG/LIME-EMR-Tooling/blob/dev/Procedures/restore/restore.sh)) on the VM
+2. Configure variables in .env
+3. Schedule scripts in crontab
+```
+# Full backup at 2:00 AM GMT daily
+0 2 * * * /home/lime/full_backup.sh
+# Incremental backup every hour on the hour
+0 * * * * /home/lime/incremental_backup.sh
+```
+4. Add execute permission on scripts
+```
+chmod +x /home/lime/full_backup.sh /home/lime/incremental_backup.sh
+```
+5. Verify scripts execution (nightly and hourly) + restoration
+6. Verify monitoring metrics reporting correctly
+
+# Demonstration on MSF FiWi 
