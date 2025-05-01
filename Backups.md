@@ -2,6 +2,7 @@
 * Nightly full backups at 2 am GMT
 * Hourly incremental backups
 * Backup folder: /home/backup/
+* Backup log file: /var/log/backup.log
 * Scheduler: Crontab
 * Retention: 30 last full backups, 72 last hourly backups
 * Redundancy: remote NAS managed by infra team
@@ -22,8 +23,14 @@
 ```
 chmod +x /home/lime/full_backup.sh /home/lime/incremental_backup.sh
 ```
-5. Verify scripts execution (nightly and hourly) + restoration
-6. Verify monitoring metrics reporting correctly
+5. Configure logs
+```
+/home/lime/full_backup.sh >> /var/log/backup.log 2>&1
+/home/lime/incremental_backup.sh >> /var/log/backup.log 2>&1
+/home/lime/restore_backup.sh >> /var/log/backup.log 2>&1
+```
+6. Verify scripts execution (nightly and hourly) + restoration
+7. Verify monitoring metrics reporting correctly
 
 # Demonstration on MSF FiWi 
 * Setup
