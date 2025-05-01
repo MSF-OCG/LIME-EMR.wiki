@@ -48,9 +48,7 @@ export TRAEFIK="false" && ./stop-demo.sh
 export TRAEFIK="false" && ./start-demo.sh
 ```
 
-# Demonstration on MSF FiWi 
-* Setup
+# Restoration Demonstration on MSF FiWi CH555
 
-* Execution
+https://github.com/user-attachments/assets/b387e32a-aabe-44cf-81ff-cb829097516d
 
-* Restoration
