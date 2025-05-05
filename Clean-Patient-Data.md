@@ -1,5 +1,3 @@
-# OpenMRS 3.x Go-Live Database Cleanup Script
-
 ## Overview
 
 This script is designed to clean up an OpenMRS 3.x database before go-live by removing patient demographic data, clinical data, and resetting various database elements. It's specifically prepared for the Mosul Go-Live (April, 2025).
