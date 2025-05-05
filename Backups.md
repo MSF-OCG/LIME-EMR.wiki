@@ -52,3 +52,6 @@ export TRAEFIK="false" && ./start-demo.sh
 
 https://github.com/user-attachments/assets/b387e32a-aabe-44cf-81ff-cb829097516d
 
+# Contact Person
+[Michael Bontyes (Madiro)](https://github.com/MSF-OCG/LIME-EMR-Tooling/commits?author=michaelbontyes)
+
