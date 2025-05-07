@@ -1,8 +1,10 @@
-## Go-live Sequence
+## Go-live Technical Sequence
 
 ### Setup + deploy
 1. Deploy latest LIME
-2. 
+2. Verify Backups
+3. Verify URLS
+4. Verify monitors
 
 ### DB prep
 2. Use UAT DB - run clean patient script
