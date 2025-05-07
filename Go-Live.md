@@ -1,17 +1,17 @@
 ## Go-live Technical Sequence
 
-### Setup + deploy
+### A) Setup + deploy
 1. Deploy latest LIME
 2. Verify Backups
 3. Verify URLS
 4. Verify monitors
 
-### DB prep
+### B) DB prep
 1. Use UAT DB - run clean patient script
 2. Run create users script
 3. Implementer to review 
 
-### OpenFN
+### C) OpenFN
 1. Run OpenFN WF1 on CH555 - use cursor to fetch smaller samples of data ( { "lastRunDateTime":"2025-04-03T010:01:24.000Z" }  
 2. QA OpenMRS on CH555 (check patients created + OpenMRS IDs in DHIS2)  
 3. Replicate on Prod  
