@@ -12,9 +12,9 @@
 3. Implementer to review 
 
 ### OpenFN
-a1. Run OpenFN WF1 on CH555 - use cursor to fetch smaller samples of data ( { "lastRunDateTime":"2025-04-03T010:01:24.000Z" }  
-a2. QA OpenMRS on CH555 (check patients created + OpenMRS IDs in DHIS2)  
-a3. Replicate on Prod  
-b1. Run OpenFN WF2 on CH555  
-b2. QA DHIS2 on CH555 (patient obs)
-b3. Replicate on Prod
+1. Run OpenFN WF1 on CH555 - use cursor to fetch smaller samples of data ( { "lastRunDateTime":"2025-04-03T010:01:24.000Z" }  
+2. QA OpenMRS on CH555 (check patients created + OpenMRS IDs in DHIS2)  
+3. Replicate on Prod  
+4. Run OpenFN WF2 on CH555  
+5. QA DHIS2 on CH555 (patient obs)
+6. Replicate on Prod
