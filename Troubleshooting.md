@@ -26,11 +26,13 @@ sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin d
 <img width="1672" alt="Screenshot 2025-04-24 at 2 43 43 PM" src="https://github.com/user-attachments/assets/93a71591-a647-46f3-aeed-c6dd64f016ee" />
 
 > **Solution**  
-`services:  
+```
+services:  
   mysql:  
     image: mysql:5.7  
     ports:  
-      - "3306:3306" `   
+      - "3306:3306" 
+```   
 ` sudo systemctl stop mysql `  
 `sudo lsof -i :3306 `
 
