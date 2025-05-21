@@ -1,7 +1,8 @@
 ## Go-live Technical Sequence
 
 ### A) Setup + deploy
-1. Deploy latest LIME
+Verify available space disk for LIME and BACKUPS 
+Deploy latest LIME
 2. Verify Backups
 3. Verify URLS
 4. Verify monitors
