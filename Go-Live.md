@@ -14,6 +14,11 @@
 * Use UAT DB - run clean patient script
 * Run create users script
 * Implementer to review 
+```
+zcat -v LIME-EMR-Tooling/Backups/Mosul/mosul__20250508_140058.sql.gz  | docker exec -i ozone-msf-mosul-mysql-1 /usr/bin/mysql -u root --password='dbpassword' openmrs -v
+cat -v LIME-EMR-Tooling/Procedures/Reset\ Database/reset_db.sql | docker exec -i ozone-msf-mosul-mysql-1 /usr/bin/mysql -u openmrs --password='dbpassword' openmrs -v
+cat -v LIME-EMR-Tooling/Users/Mosul_Users_202503172205.sql | docker exec -i ozone-msf-mosul-mysql-1 /usr/bin/mysql -u openmrs --password='dbpassword' openmrs -v
+```
 
 ### OpenFN
 * Run OpenFN WF1 on CH555 - use cursor to fetch smaller samples of data:
