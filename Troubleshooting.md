@@ -1,4 +1,14 @@
 
+### FormGen error message - '<' not supported between instances of 'int' and 'str'
+<img width="833" alt="Screenshot 2025-05-23 at 5 09 36 PM" src="https://github.com/user-attachments/assets/2494566b-cc70-4da6-a8e8-70b2540abe5e" />
+Removing optionSet from that specific form solves the issue.
+**Cause**
+Int are not supported as optionSet answers:
+<img width="907" alt="Screenshot 2025-05-23 at 5 19 18 PM" src="https://github.com/user-attachments/assets/1e8a0747-4c1b-4aec-829a-29fdfcf0dae1" />
+
+> **Solution**  
+Adding integer support for optionSet answers in FormGen
+
 ### Docker project shorthand -p error 
 
 <img width="532" alt="Screenshot 2025-04-24 at 2 44 15 PM" src="https://github.com/user-attachments/assets/c8aff01c-4955-4c5d-9b77-285b4bd865c7" />
